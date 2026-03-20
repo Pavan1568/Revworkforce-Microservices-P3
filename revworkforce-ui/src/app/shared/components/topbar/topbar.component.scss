@@ -1,0 +1,48 @@
+.topbar {
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 2px 4px -1px rgba(0, 0, 0, .2), 0 4px 5px 0 rgba(0, 0, 0, .14), 0 1px 10px 0 rgba(0, 0, 0, .12);
+}
+
+.spacer {
+    flex: 1 1 auto;
+}
+
+.user-button {
+    margin-left: 16px;
+
+    .username {
+        margin-left: 8px;
+    }
+}
+
+.notification-header {
+    padding: 16px;
+    font-weight: bold;
+    color: #666;
+}
+
+.no-notifications {
+    padding: 16px;
+    color: #999;
+    text-align: center;
+}
+
+.calendar-menu {
+    padding: 10px;
+}
+
+.calendar-container {
+    width: 250px;
+}
+
+.holiday-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+h3 {
+    margin: 0 0 10px 0;
+}
